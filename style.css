@@ -1,0 +1,145 @@
+/* Background */
+body {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6));
+  background-image: url(cover.png);
+  background-size: 100vh;
+  background-position: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+/* Wrapper */
+.auth-wrapper {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass Card */
+.auth-card {
+  width: 900px;
+  height: 500px;
+  display: flex;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(0,0,0,0.5);
+}
+
+/* Left Side */
+.auth-left {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-left h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.auth-left h4 {
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.logo {
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+/* Right Side */
+.auth-right {
+  flex: 1;
+  padding: 50px;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-right h2 {
+  margin-bottom: 30px;
+}
+
+.auth-right input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: none;
+  border-bottom: 1px solid white;
+  background: transparent;
+  color: white;
+}
+
+.auth-right input:focus {
+  outline: none;
+  border-bottom: 1px solid #ff4b2b;
+}
+
+.remember {
+  display:inline-flex;
+}
+
+/* Button */
+.auth-btn {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  opacity: 0.9;
+}
+
+/* Options */
+.auth-options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.auth-options a {
+  color: #ff4b2b;
+  text-decoration: none;
+}
+
+.switch-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.switch-text span {
+  color: #ff4b2b;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+#editor {
+  border: 1px solid #ccc;
+}
+
+.card {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#results {
+  background: #fff;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.badge {
+  font-size: 16px;
+}
